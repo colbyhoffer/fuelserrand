@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-28",
+  "headline": "US strikes Cuba, refinery outages pile up, but oil and fuels barely move",
+  "intro": "Markets keep yawning at geopolitics — Cuba strikes, Hormuz mine claims, Iran tankers — while the real action for refined fuels is in outages: Port Arthur, Ecuador, and Pakistan all had refineries go down or come back up this week.",
+  "overview": "Oil and fuels markets largely shrugged off the weekend's US strike on Cuba and ongoing Hormuz tanker incidents, with analysts noting Cuba has no real supply impact and Iran's situation remains a slow-burn risk rather than an immediate price driver. On the operations side, Petroecuador's Esmeraldas refinery remains down after deadly El Niño flooding, Pakistan Refinery Limited restarted after a nine-day fire-related shutdown, and a Port Arthur, Texas refinery fire triggered and then lifted a shelter-in-place order. In policy, Trump signed a farm bill enabling year-round E15 sales, a $4B SAF plant project in Maine is on hold, and SAF mandates/offtake deals continue to expand globally (Korea, DHL/India, ENOC).",
+  "stories": [
+    {
+      "title": "From Cuba To Hormuz, Rising Geopolitical Risks Fail To Ignite Oil Prices",
+      "url": "https://www.tacenergy.com/news-and-views/market-talk/from-cuba-to-hormuz-rising-geopolitical-risks-fail-to-ignite-oil-prices",
+      "source": "TACenergy Market Talk",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "category": "markets",
+      "summary": "Oil prices briefly spiked after US strikes on Cuba but returned to break-even, with analysts noting Cuba has no domestic oil resources and poses no supply concern — just a geopolitical signal.",
+      "paywalled": false
+    },
+    {
+      "title": "Oil Prices Steady, Shrug Off US Strike on Cuba",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/28/oil-prices-steady-shrug-us-strike",
+      "source": "DTN/Progressive Farmer",
+      "publishedAt": "2026-12-28T06:51:00.000Z",
+      "category": "markets",
+      "summary": "Oil futures were mixed Monday as traders weighed the US military escalation against Cuba alongside a stalled US-Iran diplomatic standoff.",
+      "paywalled": false
+    },
+    {
+      "title": "Will gas prices rise after US strikes Cuba? What to know",
+      "url": "https://www.usatoday.com/story/money/2026/12/28/us-invasion-cuba-gas-prices/93395499007/",
+      "source": "USA TODAY",
+      "publishedAt": "2026-12-28T08:51:00.000Z",
+      "category": "markets",
+      "summary": "Analysts say US attacks on Cuba are unlikely to significantly move oil, gasoline, or diesel prices for now, though they add low-level geopolitical risk.",
+      "paywalled": false
+    },
+    {
+      "title": "Nymex Overview: NYMEX Overview: Crude Prices Moving Lower to Start Short Holiday Week -- OPIS",
+      "url": "https://www.marketwatch.com/story/nymex-overview-nymex-overview-crude-prices-moving-lower-to-start-short-holiday-week-opis-6d891115",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T08:38:00.000Z",
+      "category": "markets",
+      "summary": "Crude prices fell about 1.5% while gasoline and diesel futures gained in light holiday-week trading, per OPIS.",
+      "paywalled": false
+    },
+    {
+      "title": "Iran says mines are burning tankers. The barrel that loads inside the Gulf says otherwise",
+      "url": "https://www.ainvest.com/news/iran-says-mines-are-burning-tankers-the-barrel-that-loads-inside-the-gulf-says-otherwise-2612/",
+      "source": "ainvest",
+      "publishedAt": "2026-12-27T05:34:00.000Z",
+      "category": "markets",
+      "summary": "Iran's navy claims mines caused a third tanker fire near Hormuz, an account Reuters could not verify and that US Treasury Secretary Bessent disputed.",
+      "paywalled": false
+    },
+    {
+      "title": "Iraq sends delegation to Tehran after attacks on oil tankers",
+      "url": "https://energynews.pro/iraq-sends-delegation-to-tehran-after-attacks-on-oil-tankers",
+      "source": "energynews",
+      "publishedAt": "2026-12-28T06:04:00.000Z",
+      "category": "markets",
+      "summary": "Iraq sent a political and security delegation to Tehran to address attacks on oil tankers, among other issues.",
+      "paywalled": false
+    },
+    {
+      "title": "Fire out and shelter-in-place order lifted after oil refinery explosion near Texas coast",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/03/24/explosion-reported-at-port-arthur-s-valero-refinery",
+      "source": "Spectrum News",
+      "publishedAt": "2026-12-28T03:01:00.000Z",
+      "category": "operations",
+      "summary": "A refinery fire near Port Arthur, Texas was extinguished and a shelter-in-place order lifted after air-quality testing.",
+      "paywalled": false
+    },
+    {
+      "title": "Petroecuador Suspends Esmeraldas Refinery After El Niño Flooding",
+      "url": "https://www.briefs.co/news/petroecuador-suspends-esmeraldas-refinery-after-el-ni-o-floo/",
+      "source": "briefs",
+      "publishedAt": "2026-12-26T13:08:00.000Z",
+      "category": "operations",
+      "summary": "Petroecuador's Esmeraldas refinery, Ecuador's largest, remains shut after El Niño flooding, raising risk of fuel shortages and higher import costs.",
+      "paywalled": false
+    },
+    {
+      "title": "Esmeraldas Floods Kill 17, Refinery Halted",
+      "url": "https://www.riotimesonline.com/ecuador-esmeraldas-refinery-halts-oil-slick-river/",
+      "source": "The Rio Times",
+      "publishedAt": "2026-12-25T20:30:00.000Z",
+      "category": "operations",
+      "summary": "Floods killed 17 near Ecuador's Esmeraldas refinery; a black slick on the river has not been confirmed as oil.",
+      "paywalled": false
+    },
+    {
+      "title": "Pakistan Refinery resumes operations nine days after furnace-area fire",
+      "url": "https://www.investify.pk/news/100000166761/pakistan-refinery-resumes-operations-nine-days-after-furnace-area-fire",
+      "source": "investify.pk",
+      "publishedAt": "2026-12-28T02:55:00.000Z",
+      "category": "operations",
+      "summary": "Pakistan Refinery Limited restarted operations on December 27, nine days after a fire shut down its crude distillation unit and three other units.",
+      "paywalled": false
+    },
+    {
+      "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+      "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-28T08:00:05.000Z",
+      "category": "operations",
+      "summary": "Asian refiners are seeking stronger contract safeguards in 2027 term-supply deals with Middle Eastern producers after the US-Iran war disrupted markets.",
+      "paywalled": false
+    },
+    {
+      "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+      "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "category": "policy",
+      "summary": "Trump signed a farm policy package allowing year-round sale of higher-ethanol gasoline (E15), a win for the biofuels industry.",
+      "paywalled": false
+    },
+    {
+      "title": "Proposed $4B jet fuel plant at Loring is on hold",
+      "url": "https://www.bangordailynews.com/2026/12/27/aroostook/aroostook-business/limestone-maine-loring-dg-fuels-development-on-hold-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "category": "policy",
+      "summary": "The $4.13 billion DG Fuels sustainable jet fuel plant planned for the former Loring Air Force Base in Maine is on hold.",
+      "paywalled": false
+    },
+    {
+      "title": "Korea sets 3% sustainable aviation fuel mandate for outbound flights in 2030",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261228/korea-sets-3-sustainable-aviation-fuel-mandate-for-outbound-flights-in-2030",
+      "source": "The Korea Times",
+      "publishedAt": "2026-12-28T06:06:00.000Z",
+      "category": "policy",
+      "summary": "South Korea will mandate a minimum 1% (rising to 3% by 2030) SAF blend for outbound international flights.",
+      "paywalled": false
+    }
+  ],
+  "decks": [],
+  "prices": null,
+  "prevPrices": {
+    "date": "2026-11-05",
+    "rbobSpot": 2.728,
+    "ulsdSpot": 4.823,
+    "wtiSpot": 99.64,
+    "retailGas": 4.29,
+    "retailDiesel": 6.292,
+    "gasStocksMbbl": 208958,
+    "distStocksMbbl": 99259,
+    "gasDemandKbd": 8808,
+    "distDemandKbd": 4439,
+    "gasCrack": 14.94,
+    "dieselCrack": 102.93
+  },
+  "generatedAt": "2026-12-28T21:39:15.657Z",
+  "degraded": [
+    "prices"
+  ]
+}

@@ -1,61 +1,5 @@
 [
   {
-    "ticker": "GEVO",
-    "name": "Gevo",
-    "group": "renewables",
-    "lastReport": "2026-08-06",
-    "nextEstimate": "2026-11-05"
-  },
-  {
-    "ticker": "CLMT",
-    "name": "Calumet (Montana Renewables)",
-    "group": "renewables",
-    "lastReport": "2026-08-07",
-    "nextEstimate": "2026-11-06"
-  },
-  {
-    "ticker": "GLP",
-    "name": "Global Partners",
-    "group": "retail",
-    "lastReport": "2026-08-07",
-    "nextEstimate": "2026-11-06"
-  },
-  {
-    "ticker": "WMT",
-    "name": "Walmart",
-    "group": "bigbox",
-    "lastReport": "2026-08-20",
-    "nextEstimate": "2026-11-19"
-  },
-  {
-    "ticker": "BJ",
-    "name": "BJ's Wholesale Club",
-    "group": "bigbox",
-    "lastReport": "2026-08-21",
-    "nextEstimate": "2026-11-20"
-  },
-  {
-    "ticker": "CASY",
-    "name": "Casey's General Stores",
-    "group": "retail",
-    "lastReport": "2026-09-08",
-    "nextEstimate": "2026-12-08"
-  },
-  {
-    "ticker": "KR",
-    "name": "Kroger",
-    "group": "bigbox",
-    "lastReport": "2026-09-11",
-    "nextEstimate": "2026-12-11"
-  },
-  {
-    "ticker": "COST",
-    "name": "Costco",
-    "group": "bigbox",
-    "lastReport": "2026-09-24",
-    "nextEstimate": "2026-12-17"
-  },
-  {
     "ticker": "VLO",
     "name": "Valero Energy",
     "group": "refiner",
@@ -105,13 +49,6 @@
     "nextEstimate": "2027-01-29"
   },
   {
-    "ticker": "DK",
-    "name": "Delek US",
-    "group": "refiner",
-    "lastReport": "2026-04-29",
-    "nextEstimate": "2027-01-30"
-  },
-  {
     "ticker": "PSX",
     "name": "Phillips 66",
     "group": "refiner",
@@ -152,5 +89,68 @@
     "group": "renewables",
     "lastReport": "2026-11-05",
     "nextEstimate": "2027-02-04"
+  },
+  {
+    "ticker": "CLMT",
+    "name": "Calumet (Montana Renewables)",
+    "group": "renewables",
+    "lastReport": "2026-11-06",
+    "nextEstimate": "2027-02-05"
+  },
+  {
+    "ticker": "GLP",
+    "name": "Global Partners",
+    "group": "retail",
+    "lastReport": "2026-11-06",
+    "nextEstimate": "2027-02-05"
+  },
+  {
+    "ticker": "DK",
+    "name": "Delek US",
+    "group": "refiner",
+    "lastReport": "2026-11-06",
+    "nextEstimate": "2027-02-07"
+  },
+  {
+    "ticker": "GEVO",
+    "name": "Gevo",
+    "group": "renewables",
+    "lastReport": "2026-11-10",
+    "nextEstimate": "2027-02-09"
+  },
+  {
+    "ticker": "WMT",
+    "name": "Walmart",
+    "group": "bigbox",
+    "lastReport": "2026-11-19",
+    "nextEstimate": "2027-02-18"
+  },
+  {
+    "ticker": "BJ",
+    "name": "BJ's Wholesale Club",
+    "group": "bigbox",
+    "lastReport": "2026-11-20",
+    "nextEstimate": "2027-02-19"
+  },
+  {
+    "ticker": "KR",
+    "name": "Kroger",
+    "group": "bigbox",
+    "lastReport": "2026-12-03",
+    "nextEstimate": "2027-02-26"
+  },
+  {
+    "ticker": "COST",
+    "name": "Costco",
+    "group": "bigbox",
+    "lastReport": "2026-12-10",
+    "nextEstimate": "2027-03-04"
+  },
+  {
+    "ticker": "CASY",
+    "name": "Casey's General Stores",
+    "group": "retail",
+    "lastReport": "2026-12-08",
+    "nextEstimate": "2027-03-09"
   }
 ]
