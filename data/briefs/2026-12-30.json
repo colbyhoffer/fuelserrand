@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-30",
+  "headline": "Diesel craters to 10-month low as mild winter guts demand",
+  "intro": "Diesel just gave back its entire shortage scare in two months flat. Blame El Niño, not geopolitics — storms and warm weather have crushed December demand just as supply builds.",
+  "overview": "Diesel futures hit a 10-month low overnight, down $2/gallon over two months, as mild \"Super El Niño\" weather and coastal storms sap demand even as supply builds — a sharp reversal from a year spent fretting shortages. Crude inventories posted their biggest build since August, dragging oil and distillate cracks lower, while Europe's jet fuel market shows similar signs of ample supply with cracks back to pre-war levels. On the policy side, SAF mandates are advancing in India (1% domestic blending from 2027, with a 20%-by-2040 international target under review) while a technical review suggests fuel-qualification rules could become a bottleneck as SAF pathways diversify.",
+  "stories": [
+    {
+      "title": "Diesel Prices Slide As Supply Surplus Meets Sluggish Demand",
+      "url": "https://www.tacenergy.com/news-and-views/market-talk/diesel-prices-slide-as-supply-surplus-meets-sluggish-demand",
+      "source": "TACenergy Market Talk",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "category": "markets",
+      "summary": "Diesel futures touched a 10-month low overnight, completing a $2/gallon drop in the past two months, as softer basis and time spreads signal a near-term supply overhang after a year spent worrying about shortages; mild \"Super El Nino\" weather and coastal storms are curbing December demand.",
+      "paywalled": false
+    },
+    {
+      "title": "Week 52 - US DOE Inventory Recap",
+      "url": "https://www.tacenergy.com/news-and-views/market-talk/week-52-2026-us-doe-inventory-recap",
+      "source": "TACenergy Market Talk",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "category": "markets",
+      "summary": "TACenergy's Week 52 US DOE inventory recap.",
+      "paywalled": false
+    },
+    {
+      "title": "Viewpoint: NYH diesel eases, volatility risk remains",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2922732-viewpoint-nyh-diesel-eases-volatility-risk-remains",
+      "source": "Argus Media",
+      "publishedAt": "2026-12-30T09:43:00.000Z",
+      "category": "markets",
+      "summary": "New York Harbor diesel prices are expected to enter 2027 on firmer footing than recent outright price declines suggest, Argus says.",
+      "paywalled": true
+    },
+    {
+      "title": "Oil Futures Drop on Weekly U.S. Inventory Build",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/30/oil-futures-drop-weekly-u-s-build",
+      "source": "DTN/Progressive Farmer",
+      "publishedAt": "2026-12-30T12:51:00.000Z",
+      "category": "markets",
+      "summary": "Oil futures fell further Wednesday after EIA data showed a build in US crude inventories alongside lower refinery utilization.",
+      "paywalled": false
+    },
+    {
+      "title": "NYMEX Overview: Oil Slides on Crude Inventory Build, Distillate Stocks Rise -- OPIS",
+      "url": "https://www.marketwatch.com/story/nymex-overview-oil-slides-on-crude-inventory-build-distillate-stocks-rise-opis-fa249fb3",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T09:13:00.000Z",
+      "category": "markets",
+      "summary": "Crude oil extended losses after an unexpectedly large build in US commercial crude inventories, with distillate stocks also rising, per OPIS/EIA data.",
+      "paywalled": false
+    },
+    {
+      "title": "Oil Extends Slide as US Inventory Jump Fuels Glut Woes",
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/30/oil-extends-slide-us-inventory-jump",
+      "source": "DTN/Progressive Farmer",
+      "publishedAt": "2026-12-30T06:11:00.000Z",
+      "category": "markets",
+      "summary": "Oil extended its decline after an API report flagged a surprisingly large build in US crude inventories.",
+      "paywalled": false
+    },
+    {
+      "title": "European Jet Fuel Market Shows Signs of Ample Supply",
+      "url": "https://www.briefs.co/news/european-jet-fuel-market-shows-signs-of-ample-supply/",
+      "source": "briefs",
+      "publishedAt": "2026-12-30T13:15:00.000Z",
+      "category": "markets",
+      "summary": "Europe's jet fuel crack spread has fallen to roughly $33 with inventories near 80 million barrels, and contango signals ample near-term supply.",
+      "paywalled": false
+    },
+    {
+      "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+      "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T15:31:39.000Z",
+      "category": "markets",
+      "summary": "Europe's jet fuel market is flashing signs of ample availability, with crack spreads back to pre-war levels.",
+      "paywalled": false
+    },
+    {
+      "title": "EIA Raises USA Demand Forecast for 2026, 2027",
+      "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T15:42:36.000Z",
+      "category": "operations",
+      "summary": "EIA raised its US total energy consumption projections for 2026 and 2027 in its latest Short-Term Energy Outlook.",
+      "paywalled": false
+    },
+    {
+      "title": "Viewpoint: US states hit the gas to leave fuels behind",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2922624-viewpoint-us-states-hit-the-gas-to-leave-fuels-behind",
+      "source": "Argus Media",
+      "publishedAt": "2026-12-30T06:50:00.000Z",
+      "category": "policy",
+      "summary": "US states may accelerate efforts next year to move away from low-carbon liquid fuels and toward electric transportation, Argus argues.",
+      "paywalled": true
+    },
+    {
+      "title": "Review Finds SAF Approval Could Constrain More Diverse Fuel Pathways",
+      "url": "https://bioengineer.org/review-finds-saf-approval-could-constrain-more-diverse-fuel-pathways/",
+      "source": "BIOENGINEER",
+      "publishedAt": "2026-12-30T12:21:00.000Z",
+      "category": "policy",
+      "summary": "A review finds fuel qualification isn't the main constraint on established SAF pathways today, but could become more significant as candidate fuels diversify.",
+      "paywalled": false
+    },
+    {
+      "title": "Centre plans 1% sustainable aviation fuel blending mandate from 2027",
+      "url": "https://www.moneycontrol.com/news/india/centre-plans-1-sustainable-aviation-fuel-blending-mandate-from-2027-14114097.html",
+      "source": "Moneycontrol",
+      "publishedAt": "2026-12-30T09:28:00.000Z",
+      "category": "policy",
+      "summary": "India's government is seeking stakeholder comment on a draft national framework for a 1% SAF blending mandate starting 2027, with penalties proposed for non-compliance.",
+      "paywalled": false
+    },
+    {
+      "title": "20% by 2040! India proposes mandatory SAF blending in international flights from 2027—Explained",
+      "url": "https://www.zeebiz.com/india/news-india-sustainable-aviation-fuel-saf-framework-blending-targets-2027-2040-407881",
+      "source": "Zee Business",
+      "publishedAt": "2026-12-30T07:34:00.000Z",
+      "category": "policy",
+      "summary": "India has proposed a mandatory SAF blending target reaching 20% by 2040 for international flights starting in 2027.",
+      "paywalled": false
+    },
+    {
+      "title": "Hesitation clouds a tax relief policy meant to help farmers deal with high diesel costs",
+      "url": "https://www.austindailyherald.com/news/hesitation-clouds-a-tax-relief-policy-meant-to-help-farmers-deal-with-high-diesel-costs-6f455e55",
+      "source": "Austin Daily Herald",
+      "publishedAt": "2026-12-30T14:42:00.000Z",
+      "category": "companies",
+      "summary": "Farmers are weighing a temporary red-dyed diesel tax deferral meant to offset high diesel costs, amid unclear IRS guidance on future payments and fuel-tank inspections.",
+      "paywalled": false
+    }
+  ],
+  "decks": [],
+  "prices": null,
+  "prevPrices": {
+    "date": "2026-11-05",
+    "rbobSpot": 2.728,
+    "ulsdSpot": 4.823,
+    "wtiSpot": 99.64,
+    "retailGas": 4.29,
+    "retailDiesel": 6.292,
+    "gasStocksMbbl": 208958,
+    "distStocksMbbl": 99259,
+    "gasDemandKbd": 8808,
+    "distDemandKbd": 4439,
+    "gasCrack": 14.94,
+    "dieselCrack": 102.93
+  },
+  "generatedAt": "2026-12-30T23:24:54.175Z",
+  "degraded": [
+    "prices"
+  ]
+}
