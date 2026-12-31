@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-31",
+  "headline": "Oil rallies on fresh US-Iran war fears as 2026 closes out",
+  "intro": "Markets are ringing in the new year with the same old geopolitical hangover — Iran tensions are back on the boil, and refined fuels are along for the ride. Meanwhile, SAF policy is having a moment from India to Korea to Hamburg.",
+  "overview": "Crude and products rallied as the US and Iran traded posturing over a possible new round of strikes, capping a volatile year for energy markets, even as oil had slid earlier in the week on a surprise US crude stockpile build. On the policy side, sustainable aviation fuel mandates are advancing on multiple fronts — India's draft framework targets blending starting in 2027, Hamburg published a SAF feasibility study, and South Korea eased SAF feedstock import rules — while US marine biofuels legislation could get a boost from a Democratic Congress in 2027. In corporate moves, Vitol is buying half of SK Incheon Petrochem for $680 million and NGL Energy Partners exited crude logistics in asset sales worth about $500 million.",
+  "stories": [
+    {
+      "title": "New Year, Old Threats: Oil Rallies As War Fears Return",
+      "url": "https://www.tacenergy.com/news-and-views/market-talk/new-year-old-threats-oil-rallies-as-war-fears-return",
+      "source": "TACenergy Market Talk",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "category": "markets",
+      "summary": "Energy markets are closing out a volatile year with a fresh rally after the US and Iran signaled they may return to all-out war in the new year.",
+      "paywalled": false
+    },
+    {
+      "title": "Oil Slides as US Crude Stockpiles Surge",
+      "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T20:41:50.000Z",
+      "category": "operations",
+      "summary": "Oil fell as US crude inventories posted their biggest weekly increase since August.",
+      "paywalled": false
+    },
+    {
+      "title": "Analysts Explain Oil Price Rebound",
+      "url": "https://www.rigzone.com/news/analysts_explain_oil_price_rebound-31-dec-2026-185443-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-31T12:08:32.000Z",
+      "category": "operations",
+      "summary": "Analysts weighed in on the intraday oil price rebound seen Thursday.",
+      "paywalled": false
+    },
+    {
+      "title": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+      "url": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-31T13:06:16.000Z",
+      "category": "operations",
+      "summary": "President Trump is reportedly considering a fresh round of major military strikes against Iran, according to the New York Times.",
+      "paywalled": false
+    },
+    {
+      "title": "EIA Raises USA Demand Forecast for 2026, 2027",
+      "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T15:42:36.000Z",
+      "category": "operations",
+      "summary": "The EIA raised its US total energy consumption projections for 2026 and 2027 in its latest Short-Term Energy Outlook.",
+      "paywalled": false
+    },
+    {
+      "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+      "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T15:31:39.000Z",
+      "category": "operations",
+      "summary": "Europe's jet fuel crack spread has fallen back to pre-war levels, signaling ample availability in the market.",
+      "paywalled": false
+    },
+    {
+      "title": "Govt plans green fuel mandate for international flights, proposes 90% fuel sourcing in India",
+      "url": "https://www.fortuneindia.com/business-news/govt-plans-green-fuel-mandate-for-international-flights-proposes-90-fuel-sourcing-in-india/178668",
+      "source": "Fortune India",
+      "publishedAt": "2026-12-30T18:00:00.000Z",
+      "category": "policy",
+      "summary": "India's draft framework proposes a 1% SAF blend mandate for international flights starting 2027, rising to 5% by 2030 and 20% by 2040, with airlines possibly required to source at least 90% of fuel domestically.",
+      "paywalled": false
+    },
+    {
+      "title": "Govt plans SAF blending with jet fuel: What does it mean? Why does the aviation ministry want to make it mandatory?",
+      "url": "https://www.businesstoday.in/latest/economy/story/govt-plans-saf-blending-with-jet-fuel-what-does-it-mean-why-does-the-aviation-ministry-want-to-make-it-mandatory-576526-2026-12-31",
+      "source": "Business Today",
+      "publishedAt": "2026-12-30T19:18:00.000Z",
+      "category": "policy",
+      "summary": "India's aviation ministry is moving to make SAF blending mandatory and wants to build out a domestic SAF industry to give producers demand certainty.",
+      "paywalled": false
+    },
+    {
+      "title": "City of Hamburg Publishes Study on Sustainable Aviation Fuel Potential",
+      "url": "https://www.reuters.com/press-releases/hamburg-sustainable-aviation-fuel-study-2026-12-31/",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T06:20:00.000Z",
+      "category": "policy",
+      "summary": "The city of Hamburg published a 147-page study on SAF and eSAF production potential for the metropolitan region.",
+      "paywalled": true
+    },
+    {
+      "title": "MOTIR Approves Sandbox Exemptions for DC-Powered Buildings and Eases SAF Feedstock Import Requirements",
+      "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020537&type=N&insttCode=A260129",
+      "source": "Korea.net",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "category": "policy",
+      "summary": "South Korea's trade ministry approved regulatory sandbox exemptions easing SAF feedstock import requirements.",
+      "paywalled": false
+    },
+    {
+      "title": "Viewpoint: US marine biofuels may gain policy boost",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2923029-viewpoint-us-marine-biofuels-may-gain-policy-boost",
+      "source": "Argus Media",
+      "publishedAt": "2026-12-31T04:35:00.000Z",
+      "category": "policy",
+      "summary": "US marine biofuels legislation, including a Renewable Fuel for Ocean-Going Vessels Act, may gain traction if Democrats take Congress in 2027.",
+      "paywalled": true
+    },
+    {
+      "title": "German consumption of biobased diesel rises in 2025",
+      "url": "https://www.biobased-diesel.com/post/german-consumption-of-biobased-diesel-rises-in-2025",
+      "source": "Biobased Diesel Daily",
+      "publishedAt": "2026-12-31T15:09:00.000Z",
+      "category": "policy",
+      "summary": "German consumption of biobased diesel is rising in 2025 under the GHG quota, though stricter certification rules will pressure the supply chain starting 2027.",
+      "paywalled": false
+    },
+    {
+      "title": "Vitol to acquire 50% of SK Incheon Petrochem",
+      "url": "https://www.biobased-diesel.com/post/vitol-to-acquire-50-of-sk-incheon-petrochem",
+      "source": "Biobased Diesel Daily",
+      "publishedAt": "2026-12-30T14:59:16.000Z",
+      "category": "deals",
+      "summary": "Vitol is acquiring 50% of SK Incheon Petrochem for $680 million in its third Asia-Pacific refinery investment, partnering with SK Innovation.",
+      "paywalled": false
+    },
+    {
+      "title": "NGL Energy Partners Sells Crude Logistics Business",
+      "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-30T14:09:42.000Z",
+      "category": "operations",
+      "summary": "NGL Energy Partners divested nearly all of its crude oil logistics assets, including its stake in the Grand Mesa Pipeline, generating about $500 million across four transactions.",
+      "paywalled": false
+    }
+  ],
+  "decks": [],
+  "prices": null,
+  "prevPrices": {
+    "date": "2026-11-05",
+    "rbobSpot": 2.728,
+    "ulsdSpot": 4.823,
+    "wtiSpot": 99.64,
+    "retailGas": 4.29,
+    "retailDiesel": 6.292,
+    "gasStocksMbbl": 208958,
+    "distStocksMbbl": 99259,
+    "gasDemandKbd": 8808,
+    "distDemandKbd": 4439,
+    "gasCrack": 14.94,
+    "dieselCrack": 102.93
+  },
+  "generatedAt": "2026-12-31T18:56:20.236Z",
+  "degraded": [
+    "prices"
+  ]
+}
