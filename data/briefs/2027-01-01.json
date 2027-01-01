@@ -1,0 +1,172 @@
+{
+  "date": "2027-01-01",
+  "headline": "Iran strike fears spike Brent 7%, but refiners gain more from cheap gasoline than crude risk",
+  "intro": "Oil closed out 2026 with a bang: Brent jumped 7.1% on fresh Iran-strike headlines, dragging WTI above $80 with it. But refiners are finding more to like in a 26% pullback in gasoline than to fear in the crude spike — crack spreads, not crude prices, are still running the show.",
+  "overview": "Year-end trading was dominated by geopolitical risk as reports of possible fresh US strikes on Iran sent Brent and WTI sharply higher, with EIA data showing commercial crude stocks up 5 million barrels. Refiners are positioned to benefit from wider crack spreads even as a gasoline price slide limits the crude-cost pass-through. On policy, China entered 2027 holding its refined-product export quotas tight amid weak margins, India floated a 1%-to-20% SAF blending mandate by 2040, and Germany reported rising biobased diesel consumption alongside tightening certification rules. Operationally, a Port Arthur refinery fire triggered a brief shelter-in-place before being extinguished.",
+  "stories": [
+    {
+      "title": "Oil futures: WTI ends year above $80/bl",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2923200-oil-futures-wti-ends-year-above-80-bl",
+      "source": "Argus Media",
+      "publishedAt": "2026-12-31T14:38:00.000Z",
+      "category": "markets",
+      "summary": "WTI crude futures rose about 6% to end the year above $80/bl after reports that Trump was considering fresh strikes on Iran.",
+      "paywalled": true
+    },
+    {
+      "title": "Nymex Overview: Oil Futures Surge on Renewed Iran Tensions -- OPIS",
+      "url": "https://www.marketwatch.com/story/nymex-overview-oil-futures-surge-on-renewed-iran-tensions-opis-1abb2d15",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-31T14:16:00.000Z",
+      "category": "markets",
+      "summary": "Oil futures surged on renewed Iran tensions following reports Trump was weighing military action amid stalled diplomacy and rising Iranian attacks on shipping.",
+      "paywalled": false
+    },
+    {
+      "title": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+      "url": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2026-12-31T13:06:16.000Z",
+      "category": "operations",
+      "summary": "Trump is considering a new round of major military strikes against Iran, according to the New York Times.",
+      "paywalled": false
+    },
+    {
+      "title": "26% Gas Price Drop Gives US Oil Refiners Room to Expand Margins",
+      "url": "https://www.europesays.com/3482723/",
+      "source": "europesays",
+      "publishedAt": "2027-01-01T03:52:00.000Z",
+      "category": "markets",
+      "summary": "Brent rose 7.1% to $90.33/bbl on Iran-strike concerns, while a 26% drop in gasoline prices is seen giving US refiners room to expand margins.",
+      "paywalled": false
+    },
+    {
+      "title": "Refining Stocks: Why Cheaper Gas Is Worth Only 17¢ a Barrel",
+      "url": "https://discoveryalert.com/analysis/refining-stocks-natural-gas-crack-spreads-january-2027/",
+      "source": "discoveryalert.com",
+      "publishedAt": "2027-01-01T03:51:00.000Z",
+      "category": "markets",
+      "summary": "A 26% gasoline price slide translates to only about 17 cents a barrel for refiners; crack spreads remain the more important driver for Valero, PBF and peers heading into 2027.",
+      "paywalled": false
+    },
+    {
+      "title": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week",
+      "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "category": "operations",
+      "summary": "US commercial crude oil stocks (ex-SPR) rose 5 million barrels to 428.269 million barrels for the week ended Dec. 25, per EIA's weekly petroleum status report.",
+      "paywalled": false
+    },
+    {
+      "title": "China enters 2027 keeping a tight grip on its fuel exports",
+      "url": "https://energynews.pro/china-enters-2027-keeping-a-tight-grip-on-its-fuel-exports",
+      "source": "energynews",
+      "publishedAt": "2027-01-01T07:13:00.000Z",
+      "category": "markets",
+      "summary": "China is entering 2027 maintaining tight quotas on gasoline, diesel and jet fuel exports amid weaker refining margins and domestic supply considerations.",
+      "paywalled": false
+    },
+    {
+      "title": "Fire out and shelter-in-place order lifted after oil refinery explosion near Texas coast",
+      "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2026/03/24/explosion-reported-at-port-arthur-s-valero-refinery",
+      "source": "Spectrum News",
+      "publishedAt": "2026-12-31T14:04:00.000Z",
+      "category": "operations",
+      "summary": "A fire at an oil refinery near Port Arthur, Texas was extinguished and a shelter-in-place order lifted after air-quality testing.",
+      "paywalled": false
+    },
+    {
+      "title": "India proposes 1% SAF blending in 2027; take it to 20% by 2040",
+      "url": "https://www.iamrenew.com/policy/india-proposes-1-saf-blending-in-2027-take-it-to-20-by-2040/",
+      "source": "IamRenew",
+      "publishedAt": "2026-12-31T23:41:00.000Z",
+      "category": "policy",
+      "summary": "India's Ministry of Civil Aviation has proposed a 1% SAF blending mandate starting 2027, rising to 20% by 2040.",
+      "paywalled": false
+    },
+    {
+      "title": "German consumption of biobased diesel rises in 2025",
+      "url": "https://www.biobased-diesel.com/post/german-consumption-of-biobased-diesel-rises-in-2025",
+      "source": "Biobased Diesel Daily",
+      "publishedAt": "2026-12-31T15:09:00.000Z",
+      "category": "policy",
+      "summary": "Germany's biobased diesel consumption rose in 2025 under its GHG quota program, though stricter certification rules are expected to pressure the supply chain in 2027.",
+      "paywalled": false
+    },
+    {
+      "title": "IRFA elects new officers for 2027",
+      "url": "https://www.biobased-diesel.com/post/irfa-elects-new-officers-for-2027",
+      "source": "Biobased Diesel Daily",
+      "publishedAt": "2026-12-31T15:08:30.000Z",
+      "category": "policy",
+      "summary": "The Iowa Renewable Fuels Association elected new officers for one-year terms beginning Jan. 1, 2027.",
+      "paywalled": false
+    },
+    {
+      "title": "Reactions to Georgia gas prices after tax suspension ends",
+      "url": "https://www.wsav.com/news/reactions-to-georgia-gas-prices-after-tax-suspension-ends/",
+      "source": "WSAV-TV",
+      "publishedAt": "2027-01-01T08:19:00.000Z",
+      "category": "companies",
+      "summary": "Georgia's gas tax resumed after Governor Kemp's suspension ended, with drivers reporting higher prices at the pump.",
+      "paywalled": false
+    },
+    {
+      "title": "Drone test flight uses fuel derived from microbial synthesis and chemical conversion",
+      "url": "https://www.chemengonline.com/drone-test-flight-uses-fuel-derived-from-microbial-synthesis-and-chemical-conversion/",
+      "source": "Chemical Engineering",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "category": "policy",
+      "summary": "A drone test flight used a fuel (DMCO) derived from microbial synthesis and chemical conversion, claimed to have ~10% higher energy density than conventional jet fuel with lower soot.",
+      "paywalled": false
+    },
+    {
+      "title": "Turkey Plans to Curb Fuel Tax Hikes",
+      "url": "https://www.rigzone.com/news/wire/turkey_plans_to_curb_fuel_tax_hikes-01-jan-2027-185454-article/?rss=true",
+      "source": "Rigzone",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
+      "category": "policy",
+      "summary": "Turkey is planning to forego a planned special-consumption tax hike on fuel, according to people familiar with the matter.",
+      "paywalled": false
+    }
+  ],
+  "decks": [],
+  "prices": null,
+  "prevPrices": {
+    "date": "2026-11-05",
+    "rbobSpot": 2.728,
+    "ulsdSpot": 4.823,
+    "wtiSpot": 99.64,
+    "retailGas": 4.29,
+    "retailDiesel": 6.292,
+    "gasStocksMbbl": 208958,
+    "distStocksMbbl": 99259,
+    "gasDemandKbd": 8808,
+    "distDemandKbd": 4439,
+    "gasCrack": 14.94,
+    "dieselCrack": 102.93
+  },
+  "weekAhead": [
+    {
+      "date": "Wed, Jan 6",
+      "label": "EIA Weekly Petroleum Status Report (10:30am ET) — inventories, demand, refinery runs"
+    },
+    {
+      "date": "Wed, Jan 6",
+      "label": "EIA This Week in Petroleum analysis"
+    },
+    {
+      "date": "Tue, Jan 5",
+      "label": "EPA weekly RIN transaction data update"
+    },
+    {
+      "date": "Mon, Jan 4",
+      "label": "EIA weekly retail gasoline & diesel prices (Mon PM)"
+    }
+  ],
+  "generatedAt": "2027-01-01T18:58:16.192Z",
+  "degraded": [
+    "prices"
+  ]
+}
